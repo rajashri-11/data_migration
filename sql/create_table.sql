@@ -1,0 +1,6 @@
+CREATE OR REPLACE TABLE POSTS_CLEAN (
+  userId INT,
+  id INT,
+  title STRING,
+  body STRING
+);

@@ -1,0 +1,3 @@
+COPY INTO @my_s3_stagesnowflake_unload
+FROM POSTS_YESTERDAY
+FILE_FORMAT = (TYPE = PARQUET);

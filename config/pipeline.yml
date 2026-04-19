@@ -1,0 +1,8 @@
+pipeline:
+  bucket: s3project18
+  raw_path: snowflake_unload/
+  processed_path: processeddata/
+
+snowflake:
+  source_table: POSTS_YESTERDAY
+  target_table: POSTS_CLEAN
